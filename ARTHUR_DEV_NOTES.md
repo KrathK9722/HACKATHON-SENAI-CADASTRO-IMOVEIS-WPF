@@ -19,7 +19,7 @@ Criar cards para tela inicial mostrando as casas do banco de dados.
 
 ### NOTAS DE DESENVOLVIMENTO
 
-SENHA E USUÁRIO BANCO: arthur.kochan | Senha: ArtH@8153
+Credenciais do banco: configure as suas em `connectionString` (global.cs). Nunca salve senhas no repositório.
 
         int page = 0;
         if clickbutton 
